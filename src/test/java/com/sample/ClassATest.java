@@ -1,6 +1,6 @@
 package com.sample;
 
-public class ClassA {
+public class ClassATest {
 	
 	private void method1() {
 		System.out.println("1");

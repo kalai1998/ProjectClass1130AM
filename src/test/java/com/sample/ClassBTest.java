@@ -1,6 +1,6 @@
 package com.sample;
 
-public class ClassB {
+public class ClassBTest {
 
 	private void java() {
 
